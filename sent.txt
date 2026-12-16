@@ -6282,3 +6282,8 @@ tazkarti:al-ahly:fibawomensbasketballleagueafrica20262
 tazkarti:al-ahly:oraleague20262027105
 tazkarti:al-ahly:fibawomensbasketballleagueafrica202610
 tazkarti:al-ahly:egyptianbasketballsupercup1
+vox:2026-12-16:0028-570665
+vox:2026-12-16:0028-570667
+vox:2026-12-16:0028-570666
+vox:2026-12-16:0028-570668
+tazkarti:al-ahly:cafconfederationcup202620273
