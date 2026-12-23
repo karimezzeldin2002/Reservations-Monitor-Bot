@@ -6359,3 +6359,5 @@ tazkarti:al-ahly:fibawomensbasketballleagueafrica202625
 vox:2026-12-20:0028-574384
 tazkarti:al-ahly:fibawomensbasketballleagueafrica202629
 tazkarti:al-ahly:oraleague20262027120
+tazkarti:al-ahly:basketballwomanandjuniorschampionship2026202720
+tazkarti:al-ahly:basketballwomanandjuniorschampionship2026202721
